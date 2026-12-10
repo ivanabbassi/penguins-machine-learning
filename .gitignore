@@ -1,0 +1,9 @@
+# Archivos que genera Python al ejecutar
+__pycache__/
+*.pyc
+
+# Configuración del editor
+.vscode/
+
+# Otros
+.ipynb_checkpoints/
